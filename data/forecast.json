@@ -1,24 +1,13 @@
 {
   "periods": [
     {
-      "name": "This Afternoon",
-      "temperature": 48,
-      "temperatureUnit": "F",
-      "windSpeed": "8 mph",
-      "windDirection": "S",
-      "shortForecast": "Partly Sunny",
-      "detailedForecast": "Partly sunny, with a high near 48. South wind around 8 mph.",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 1
-    },
-    {
       "name": "Tonight",
       "temperature": 33,
       "temperatureUnit": "F",
-      "windSpeed": "2 to 8 mph",
+      "windSpeed": "2 to 6 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 33. South wind 2 to 8 mph.",
+      "detailedForecast": "Mostly clear, with a low around 33. South wind 2 to 6 mph.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 0
     },
@@ -29,7 +18,7 @@
       "windSpeed": "2 to 7 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Cloudy then Chance Light Rain",
-      "detailedForecast": "A chance of rain and a chance of rain showers after 2pm. Mostly cloudy, with a high near 54. Southeast wind 2 to 7 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+      "detailedForecast": "A chance of rain after 2pm. Mostly cloudy, with a high near 54. Southeast wind 2 to 7 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
       "isDaytime": true,
       "probabilityOfPrecipitation": 48
     },
@@ -43,65 +32,26 @@
       "detailedForecast": "Rain. Cloudy, with a low around 42. South wind 7 to 16 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 99
+    },
+    {
+      "name": "Monday",
+      "temperature": 45,
+      "temperatureUnit": "F",
+      "windSpeed": "9 to 17 mph",
+      "windDirection": "NW",
+      "shortForecast": "Light Rain Likely",
+      "detailedForecast": "Rain likely before 1pm. Mostly cloudy, with a high near 45. Northwest wind 9 to 17 mph, with gusts as high as 32 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 60
     }
   ],
   "hourly": [
     {
-      "startTime": "2026-11-28T15:00:00-05:00",
-      "temperature": 48,
-      "temperatureUnit": "F",
-      "windSpeed": "8 mph",
-      "windDirection": "S",
-      "shortForecast": "Partly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 1
-    },
-    {
-      "startTime": "2026-11-28T16:00:00-05:00",
-      "temperature": 44,
-      "temperatureUnit": "F",
-      "windSpeed": "8 mph",
-      "windDirection": "S",
-      "shortForecast": "Mostly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-11-28T17:00:00-05:00",
-      "temperature": 43,
-      "temperatureUnit": "F",
-      "windSpeed": "8 mph",
-      "windDirection": "SW",
-      "shortForecast": "Mostly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-11-28T18:00:00-05:00",
-      "temperature": 42,
-      "temperatureUnit": "F",
-      "windSpeed": "8 mph",
-      "windDirection": "SW",
-      "shortForecast": "Partly Cloudy",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-11-28T19:00:00-05:00",
-      "temperature": 40,
-      "temperatureUnit": "F",
-      "windSpeed": "7 mph",
-      "windDirection": "SW",
-      "shortForecast": "Mostly Clear",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 0
-    },
-    {
       "startTime": "2026-11-28T20:00:00-05:00",
-      "temperature": 39,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "windSpeed": "7 mph",
-      "windDirection": "SW",
+      "windSpeed": "2 mph",
+      "windDirection": "S",
       "shortForecast": "Mostly Clear",
       "isDaytime": false,
       "probabilityOfPrecipitation": 0
@@ -110,7 +60,7 @@
       "startTime": "2026-11-28T21:00:00-05:00",
       "temperature": 38,
       "temperatureUnit": "F",
-      "windSpeed": "6 mph",
+      "windSpeed": "3 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear",
       "isDaytime": false,
@@ -122,7 +72,7 @@
       "temperatureUnit": "F",
       "windSpeed": "6 mph",
       "windDirection": "SW",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Clear",
       "isDaytime": false,
       "probabilityOfPrecipitation": 0
     },
@@ -285,6 +235,56 @@
       "shortForecast": "Chance Light Rain",
       "isDaytime": true,
       "probabilityOfPrecipitation": 33
+    },
+    {
+      "startTime": "2026-11-29T15:00:00-05:00",
+      "temperature": 53,
+      "temperatureUnit": "F",
+      "windSpeed": "7 mph",
+      "windDirection": "SE",
+      "shortForecast": "Chance Light Rain",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 48
+    },
+    {
+      "startTime": "2026-11-29T16:00:00-05:00",
+      "temperature": 52,
+      "temperatureUnit": "F",
+      "windSpeed": "6 mph",
+      "windDirection": "SE",
+      "shortForecast": "Chance Light Rain",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 33
+    },
+    {
+      "startTime": "2026-11-29T17:00:00-05:00",
+      "temperature": 52,
+      "temperatureUnit": "F",
+      "windSpeed": "7 mph",
+      "windDirection": "SE",
+      "shortForecast": "Chance Light Rain",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 47
+    },
+    {
+      "startTime": "2026-11-29T18:00:00-05:00",
+      "temperature": 51,
+      "temperatureUnit": "F",
+      "windSpeed": "7 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain Likely",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 71
+    },
+    {
+      "startTime": "2026-11-29T19:00:00-05:00",
+      "temperature": 50,
+      "temperatureUnit": "F",
+      "windSpeed": "7 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain Likely",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 61
     }
   ]
 }
