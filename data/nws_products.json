@@ -1,47 +1,51 @@
 {
-  "generatedAt": "2026-12-07T09:58:38.284972Z",
+  "generatedAt": "2026-12-07T23:44:31.957038Z",
   "watches": [],
   "mesoscaleDiscussions": [],
   "statements": [
     {
-      "id": "9640132a-7dd0-4b42-8ba5-1e5ce30b1d51",
-      "code": "SVS",
-      "type": "Severe Weather Statement",
+      "id": "74c1396f-c54f-4858-8519-5dcac078a51c",
+      "code": "HWO",
+      "type": "Hazardous Weather Outlook",
       "office": "KPBZ",
-      "issued": "2026-12-07T09:56:00+00:00",
+      "issued": "2026-12-07T23:36:00+00:00",
       "expires": null,
-      "location": "Indiana PA-Westmoreland PA",
-      "hazard": "PAC063-129-071006- /O.CAN.KPBZ.SV.W.0380.000000T0000Z-261207T1000Z/",
+      "location": "NWS Pittsburgh PA (PBZ) coverage area",
+      "hazard": "Tonight. No hazardous weather is expected at this time.",
       "distanceMiles": null,
-      "headline": "Severe Weather Statement",
-      "summary": "PAC063-129-071006- /O.CAN.KPBZ.SV.W.0380.000000T0000Z-261207T1000Z/",
+      "headline": "Hazardous Weather Outlook",
+      "summary": "Tonight. No hazardous weather is expected at this time.",
+      "details": [
+        {
+          "label": "Today's Hazards",
+          "text": "Tonight. No hazardous weather is expected at this time."
+        },
+        {
+          "label": "Extended Outlook",
+          "text": "Tuesday through Sunday. No hazardous weather is expected at this time."
+        }
+      ],
+      "url": "https://api.weather.gov/products/74c1396f-c54f-4858-8519-5dcac078a51c"
+    },
+    {
+      "id": "57883375-3c99-4abd-8ffe-57a23901293e",
+      "code": "NPW",
+      "type": "Non-Precipitation Warnings / Watches / Advisories",
+      "office": "KPBZ",
+      "issued": "2026-12-07T23:36:00+00:00",
+      "expires": null,
+      "location": "Eastern Tucker",
+      "hazard": "URGENT - WEATHER MESSAGE WVZ514-080045-",
+      "distanceMiles": null,
+      "headline": "Non-Precipitation Warnings / Watches / Advisories",
+      "summary": "URGENT - WEATHER MESSAGE WVZ514-080045-",
       "details": [
         {
           "label": "Product detail",
-          "text": "000 SVSPBZ Severe Weather Statement 456 AM EST Mon Dec 7 2026 PAC063-129-071006- /O.CAN.KPBZ.SV.W.0380.000000T0000Z-261207T1000Z/ Indiana PA-Westmoreland PA- 456 AM EST Mon Dec 7 2026"
+          "text": "000 NPWPBZ URGENT - WEATHER MESSAGE 636 PM EST Mon Dec 7 2026 WVZ514-080045- /O.CAN.KPBZ.WI.Y.0013.000000T0000Z-261208T0300Z/ Eastern Tucker- Including the cities of Davis, Canaan Valley, and Thomas"
         }
       ],
-      "url": "https://api.weather.gov/products/9640132a-7dd0-4b42-8ba5-1e5ce30b1d51"
-    },
-    {
-      "id": "b6cc11d6-a045-49b3-ad82-a67f95050c35",
-      "code": "SVS",
-      "type": "Severe Weather Statement",
-      "office": "KPBZ",
-      "issued": "2026-12-07T09:35:00+00:00",
-      "expires": null,
-      "location": "Armstrong PA",
-      "hazard": "Expect damage to roofs, siding, and trees. Locations impacted include... Indiana, Homer City, McChesneytown-Loyalhanna, Blairsville, Derry, Ligonier, Black",
-      "distanceMiles": null,
-      "headline": "Severe Weather Statement",
-      "summary": "Expect damage to roofs, siding, and trees. Locations impacted include... Indiana, Homer City, McChesneytown-Loyalhanna, Blairsville, Derry, Ligonier, Black Lick, Clymer, New Florence, Chevy Chase Heights, Seward, Bolivar, Ernest, Cherry Tree, Glen Campbell, Laurel Mountain, Armagh, Lucerne Mines and Dixonville.",
-      "details": [
-        {
-          "label": "Hazards",
-          "text": "Expect damage to roofs, siding, and trees. Locations impacted include... Indiana, Homer City, McChesneytown-Loyalhanna, Blairsville, Derry, Ligonier, Black Lick, Clymer, New Florence, Chevy Chase Heights, Seward, Bolivar, Ernest, Cherry Tree, Glen Campbell, Laurel Mountain, Armagh, Lucerne Mines and Dixonville."
-        }
-      ],
-      "url": "https://api.weather.gov/products/b6cc11d6-a045-49b3-ad82-a67f95050c35"
+      "url": "https://api.weather.gov/products/57883375-3c99-4abd-8ffe-57a23901293e"
     }
   ]
 }
