@@ -1,17 +1,6 @@
 {
   "periods": [
     {
-      "name": "This Afternoon",
-      "temperature": 58,
-      "temperatureUnit": "F",
-      "windSpeed": "6 mph",
-      "windDirection": "SE",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny, with a high near 58. Southeast wind around 6 mph.",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
       "name": "Tonight",
       "temperature": 42,
       "temperatureUnit": "F",
@@ -40,52 +29,23 @@
       "windSpeed": "15 mph",
       "windDirection": "SE",
       "shortForecast": "Light Rain",
-      "detailedForecast": "Rain. Mostly cloudy, with a low around 46. Southeast wind around 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+      "detailedForecast": "Rain. Mostly cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind around 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 98
+    },
+    {
+      "name": "Thursday",
+      "temperature": 57,
+      "temperatureUnit": "F",
+      "windSpeed": "13 to 17 mph",
+      "windDirection": "SW",
+      "shortForecast": "Light Rain Likely",
+      "detailedForecast": "Rain likely before 1pm. Mostly cloudy, with a high near 57. Southwest wind 13 to 17 mph, with gusts as high as 32 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 66
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-22T14:00:00-05:00",
-      "temperature": 57,
-      "temperatureUnit": "F",
-      "windSpeed": "6 mph",
-      "windDirection": "S",
-      "shortForecast": "Partly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-12-22T15:00:00-05:00",
-      "temperature": 57,
-      "temperatureUnit": "F",
-      "windSpeed": "6 mph",
-      "windDirection": "S",
-      "shortForecast": "Mostly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-12-22T16:00:00-05:00",
-      "temperature": 57,
-      "temperatureUnit": "F",
-      "windSpeed": "5 mph",
-      "windDirection": "S",
-      "shortForecast": "Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
-    {
-      "startTime": "2026-12-22T17:00:00-05:00",
-      "temperature": 54,
-      "temperatureUnit": "F",
-      "windSpeed": "5 mph",
-      "windDirection": "SE",
-      "shortForecast": "Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 0
-    },
     {
       "startTime": "2026-12-22T18:00:00-05:00",
       "temperature": 51,
@@ -285,6 +245,46 @@
       "shortForecast": "Light Rain",
       "isDaytime": true,
       "probabilityOfPrecipitation": 97
+    },
+    {
+      "startTime": "2026-12-23T14:00:00-05:00",
+      "temperature": 59,
+      "temperatureUnit": "F",
+      "windSpeed": "13 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 92
+    },
+    {
+      "startTime": "2026-12-23T15:00:00-05:00",
+      "temperature": 60,
+      "temperatureUnit": "F",
+      "windSpeed": "13 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain Likely",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 63
+    },
+    {
+      "startTime": "2026-12-23T16:00:00-05:00",
+      "temperature": 61,
+      "temperatureUnit": "F",
+      "windSpeed": "14 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain Likely",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 56
+    },
+    {
+      "startTime": "2026-12-23T17:00:00-05:00",
+      "temperature": 60,
+      "temperatureUnit": "F",
+      "windSpeed": "14 mph",
+      "windDirection": "SE",
+      "shortForecast": "Light Rain Likely",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 69
     }
   ]
 }
