@@ -1,24 +1,13 @@
 {
   "periods": [
     {
-      "name": "This Afternoon",
-      "temperature": 60,
-      "temperatureUnit": "F",
-      "windSpeed": "15 mph",
-      "windDirection": "SE",
-      "shortForecast": "Light Rain Likely",
-      "detailedForecast": "Rain likely. Cloudy, with a high near 60. Southeast wind around 15 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 64
-    },
-    {
       "name": "Tonight",
       "temperature": 53,
       "temperatureUnit": "F",
       "windSpeed": "14 mph",
       "windDirection": "S",
       "shortForecast": "Light Rain",
-      "detailedForecast": "Rain. Mostly cloudy. Low around 53, with temperatures rising to around 60 overnight. South wind around 14 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+      "detailedForecast": "Rain. Mostly cloudy. Low around 53, with temperatures rising to around 60 overnight. South wind around 14 mph. Chance of precipitation is 100%. New rainfall amounts less than a tenth of an inch possible.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 98
     },
@@ -43,49 +32,20 @@
       "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Southwest wind 9 to 16 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 33
+    },
+    {
+      "name": "Christmas Day",
+      "temperature": 32,
+      "temperatureUnit": "F",
+      "windSpeed": "16 to 21 mph",
+      "windDirection": "SW",
+      "shortForecast": "Chance Light Snow",
+      "detailedForecast": "A chance of snow before 1pm. Partly sunny, with a high near 32. Southwest wind 16 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 28
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-23T17:00:00-05:00",
-      "temperature": 60,
-      "temperatureUnit": "F",
-      "windSpeed": "15 mph",
-      "windDirection": "SE",
-      "shortForecast": "Light Rain Likely",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 64
-    },
-    {
-      "startTime": "2026-12-23T18:00:00-05:00",
-      "temperature": 58,
-      "temperatureUnit": "F",
-      "windSpeed": "14 mph",
-      "windDirection": "SE",
-      "shortForecast": "Chance Light Rain",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 35
-    },
-    {
-      "startTime": "2026-12-23T19:00:00-05:00",
-      "temperature": 58,
-      "temperatureUnit": "F",
-      "windSpeed": "13 mph",
-      "windDirection": "SE",
-      "shortForecast": "Light Rain Likely",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 56
-    },
-    {
-      "startTime": "2026-12-23T20:00:00-05:00",
-      "temperature": 58,
-      "temperatureUnit": "F",
-      "windSpeed": "14 mph",
-      "windDirection": "SE",
-      "shortForecast": "Light Rain",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 80
-    },
     {
       "startTime": "2026-12-23T21:00:00-05:00",
       "temperature": 59,
@@ -285,6 +245,46 @@
       "shortForecast": "Mostly Cloudy",
       "isDaytime": true,
       "probabilityOfPrecipitation": 13
+    },
+    {
+      "startTime": "2026-12-24T17:00:00-05:00",
+      "temperature": 39,
+      "temperatureUnit": "F",
+      "windSpeed": "12 mph",
+      "windDirection": "SW",
+      "shortForecast": "Slight Chance Light Snow",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 15
+    },
+    {
+      "startTime": "2026-12-24T18:00:00-05:00",
+      "temperature": 38,
+      "temperatureUnit": "F",
+      "windSpeed": "10 mph",
+      "windDirection": "W",
+      "shortForecast": "Slight Chance Light Snow",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 16
+    },
+    {
+      "startTime": "2026-12-24T19:00:00-05:00",
+      "temperature": 37,
+      "temperatureUnit": "F",
+      "windSpeed": "9 mph",
+      "windDirection": "W",
+      "shortForecast": "Slight Chance Light Snow",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 18
+    },
+    {
+      "startTime": "2026-12-24T20:00:00-05:00",
+      "temperature": 36,
+      "temperatureUnit": "F",
+      "windSpeed": "10 mph",
+      "windDirection": "SW",
+      "shortForecast": "Slight Chance Light Snow",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 19
     }
   ]
 }
