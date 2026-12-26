@@ -1,26 +1,15 @@
 {
   "periods": [
     {
-      "name": "Christmas Day",
-      "temperature": 33,
-      "temperatureUnit": "F",
-      "windSpeed": "16 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny, with a high near 33. West wind around 16 mph, with gusts as high as 31 mph.",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 7
-    },
-    {
       "name": "Tonight",
       "temperature": 29,
       "temperatureUnit": "F",
       "windSpeed": "12 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 29. Southwest wind around 12 mph, with gusts as high as 28 mph.",
+      "detailedForecast": "Mostly clear, with a low around 29. Southwest wind around 12 mph, with gusts as high as 26 mph.",
       "isDaytime": false,
-      "probabilityOfPrecipitation": 2
+      "probabilityOfPrecipitation": 1
     },
     {
       "name": "Saturday",
@@ -43,59 +32,20 @@
       "detailedForecast": "Mostly cloudy, with a low around 30. South wind 0 to 5 mph.",
       "isDaytime": false,
       "probabilityOfPrecipitation": 0
+    },
+    {
+      "name": "Sunday",
+      "temperature": 45,
+      "temperatureUnit": "F",
+      "windSpeed": "2 mph",
+      "windDirection": "E",
+      "shortForecast": "Mostly Cloudy",
+      "detailedForecast": "Mostly cloudy, with a high near 45. East wind around 2 mph.",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 14
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-25T15:00:00-05:00",
-      "temperature": 32,
-      "temperatureUnit": "F",
-      "windSpeed": "17 mph",
-      "windDirection": "W",
-      "shortForecast": "Partly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 9
-    },
-    {
-      "startTime": "2026-12-25T16:00:00-05:00",
-      "temperature": 33,
-      "temperatureUnit": "F",
-      "windSpeed": "16 mph",
-      "windDirection": "W",
-      "shortForecast": "Partly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 7
-    },
-    {
-      "startTime": "2026-12-25T17:00:00-05:00",
-      "temperature": 32,
-      "temperatureUnit": "F",
-      "windSpeed": "14 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Sunny",
-      "isDaytime": true,
-      "probabilityOfPrecipitation": 5
-    },
-    {
-      "startTime": "2026-12-25T18:00:00-05:00",
-      "temperature": 32,
-      "temperatureUnit": "F",
-      "windSpeed": "12 mph",
-      "windDirection": "SW",
-      "shortForecast": "Partly Cloudy",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 2
-    },
-    {
-      "startTime": "2026-12-25T19:00:00-05:00",
-      "temperature": 32,
-      "temperatureUnit": "F",
-      "windSpeed": "10 mph",
-      "windDirection": "SW",
-      "shortForecast": "Mostly Clear",
-      "isDaytime": false,
-      "probabilityOfPrecipitation": 0
-    },
     {
       "startTime": "2026-12-25T20:00:00-05:00",
       "temperature": 31,
@@ -285,6 +235,56 @@
       "shortForecast": "Mostly Cloudy",
       "isDaytime": true,
       "probabilityOfPrecipitation": 1
+    },
+    {
+      "startTime": "2026-12-26T15:00:00-05:00",
+      "temperature": 44,
+      "temperatureUnit": "F",
+      "windSpeed": "9 mph",
+      "windDirection": "SW",
+      "shortForecast": "Mostly Sunny",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 1
+    },
+    {
+      "startTime": "2026-12-26T16:00:00-05:00",
+      "temperature": 44,
+      "temperatureUnit": "F",
+      "windSpeed": "7 mph",
+      "windDirection": "SW",
+      "shortForecast": "Mostly Sunny",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 1
+    },
+    {
+      "startTime": "2026-12-26T17:00:00-05:00",
+      "temperature": 42,
+      "temperatureUnit": "F",
+      "windSpeed": "6 mph",
+      "windDirection": "SW",
+      "shortForecast": "Mostly Cloudy",
+      "isDaytime": true,
+      "probabilityOfPrecipitation": 1
+    },
+    {
+      "startTime": "2026-12-26T18:00:00-05:00",
+      "temperature": 40,
+      "temperatureUnit": "F",
+      "windSpeed": "5 mph",
+      "windDirection": "S",
+      "shortForecast": "Mostly Cloudy",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 0
+    },
+    {
+      "startTime": "2026-12-26T19:00:00-05:00",
+      "temperature": 37,
+      "temperatureUnit": "F",
+      "windSpeed": "3 mph",
+      "windDirection": "S",
+      "shortForecast": "Mostly Cloudy",
+      "isDaytime": false,
+      "probabilityOfPrecipitation": 0
     }
   ]
 }
